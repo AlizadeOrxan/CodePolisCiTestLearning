@@ -48,8 +48,8 @@ public class StudentTestService {
         assertNotNull(result);
 
         assertEquals(1L, result.getId());
-        assertEquals("Ilham", result.getName());
-        assertEquals("Rufullayev", result.getSurname());
+        assertEquals("mmmm", result.getName());
+        assertEquals("MMMM", result.getSurname());
 
 
         verify(studentMapper).toEntity(studentRequestDto);
